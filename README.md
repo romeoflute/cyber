@@ -1,23 +1,46 @@
-# Cyber-Security Agent
+# **Cyber – AI-Powered Cybersecurity Analyzer**
 
-## A Code Analyzer via Semgrep MCP server for Azure and GCP
+The **Cyber** is a Cybersecurity Analyzer, an AI-powered web application that analyzes Python code for security vulnerabilities.  
+It combines intelligent reasoning from OpenAI with high-precision static analysis from Semgrep to help developers find and fix issues quickly.
 
-![Course Image](assets/cyber.png)
+---
 
-_If you're looking at this in Cursor, please right click on the filename in the Explorer on the left, and select "Open preview", to view it in formatted glory._
+## 🚀 Features
 
-### Welcome to the Week 3 Days 1 and 2 project..
+### 🔍 AI-Powered Security Reasoning
+Uses OpenAI’s latest models to:
+- Understand code behavior and context  
+- Explain vulnerabilities in plain language  
+- Recommend actionable fixes  
 
-Please clone this repo:
+### 🛡️ Semgrep Static Analysis
+Integrates **Semgrep** for:
+- Fast static scanning  
+- Detection of common coding mistakes and security issues  
+- Support for custom and community rulesets  
 
-```bash
-git clone https://github.com/ed-donner/cyber.git
-```
+### 🌐 Full-Stack Web Application
+Built with:
+- **React / Next.js** frontend  
+- **FastAPI** backend  
+- **MCP (Model Context Protocol)** for tool calling  
+- **Semgrep MCP server** for static code scanning  
 
-Then open this as a project in Cursor; then head into the week3 directory and start with guide "day1.part0" - right click and select "Open Preview".
+### 🐳 Dockerized
+- Backend and frontend fully containerized  
+- Consistent Dev → Prod execution  
 
-#### Keep in mind
+### ☁️ Cloud-Ready with Terraform
+- Designed for deployment automation  
+- Infrastructure-as-Code setup for cloud providers (AWS recommended)
 
-- Please submit your community_contributions, including links to your repos, in the production repo community_contributions folder
-- Regularly do a git pull to get the latest code
-- Reach out in Udemy or email (ed@edwarddonner.com) if I can help!
+---
+
+## 🧠 Architecture Overview
+
+```text
+Frontend (Next.js / React)
+        ↓
+Backend (FastAPI)
+        ↓
+OpenAI Agent → Semgrep MCP → Semgrep Engine
