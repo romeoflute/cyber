@@ -19,6 +19,7 @@ def get_semgrep_server_params() -> Dict[str, Any]:
     return {
         "command": "uvx",
         "args": [
+            "--python", "3.12",
             "--with", "mcp==1.12.2", 
             "--quiet",  # Reduce uvx output noise
             "semgrep-mcp"
